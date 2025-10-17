@@ -36,7 +36,7 @@ app.get('/me', limiter, async(req, res) => {
                     name: "Silas Ojugo",
                     stack: "Node/Express JS"
                 },
-                timestamps: getCurrentTime(),
+                timestamp: getCurrentTime(),
                 fact: response.data.fact
             })
         }else{
@@ -47,7 +47,7 @@ app.get('/me', limiter, async(req, res) => {
                     name: "Silas Ojugo",
                     stack: "Node/Express JS"
                 },
-                timestamps: getCurrentTime(),
+                timestamp: getCurrentTime(),
                 fact: "unable to get fact at this time"
             })
 
